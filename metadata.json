@@ -1,0 +1,6 @@
+{
+  "name": "P2P Monitor",
+  "description": "Serverless, browser-based peer-to-peer device monitoring platform powered by WebRTC, Web Crypto API, IndexedDB, and OPFS.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": []
+}
